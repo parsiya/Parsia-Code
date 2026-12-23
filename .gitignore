@@ -18,7 +18,9 @@
 /vendor/
 /Godeps/
 
-### Windows ###
+# Windows WSL artifact
+*:Zone.Identifier
+
 # Windows thumbnail cache files
 Thumbs.db
 ehthumbs.db
@@ -49,3 +51,7 @@ update.md
 /tmp
 
 # End of https://www.gitignore.io/api/go,linux,windows
+
+# python stuff.
+.venv/
+__pycache__/

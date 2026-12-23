@@ -80,6 +80,7 @@ directory to see the code.
     - [Customizing SimpleHTTPServer](#customizing-simplehttpserver)
     - [pcap2csv](#pcap2csv)
     - [sarif-info](#sarif-info)
+    - [Meowdoku Solver](#meowdoku-solver)
 - [.NET Remoting](#net-remoting)
 - [Rust](#rust)
     - [YAML Wrangling with Rust](#yaml-wrangling-with-rust)
@@ -122,10 +123,10 @@ Code for my set of WinAppDbg tutorials.
 3. Follow the tutorials and enjoy.
 4. If code is wrong, make an issue here or yell at me on Twitter/email/etc.
 
-- [Part 1 - Basics][winappdbg-1]
-- [Part 2 - Function Hooking and Others][winappdbg-2]
-- [Part 3 - Manipulating Function Calls][winappdbg-3]
-- [Part 4 - Bruteforcing FlareOn 2017 - Challenge 3][winappdbg-4]
+* [Part 1 - Basics][winappdbg-1]
+* [Part 2 - Function Hooking and Others][winappdbg-2]
+* [Part 3 - Manipulating Function Calls][winappdbg-3]
+* [Part 4 - Bruteforcing FlareOn 2017 - Challenge 3][winappdbg-4]
 
 [winappdbg-1]: https://parsiya.net/blog/2017-11-09-winappdbg-part-1-basics/
 [winappdbg-2]: https://parsiya.net/blog/2017-11-11-winappdbg-part-2-function-hooking-and-others/
@@ -226,8 +227,8 @@ structure creation.
 Extracts SNIs from a pcap and generates output usable in `etc/hosts` file and
 Burp config for proxying non-proxy-aware thick clients using HTTPs.
 
-- [Thick Client Proxying - Part 10 - The Hosts File][extract-sni-1]
-- [Thick Client Proxying - Part 11 - GoG Galaxy and Extract-SNI][extract-sni-2]
+* [Thick Client Proxying - Part 10 - The Hosts File][extract-sni-1]
+* [Thick Client Proxying - Part 11 - GoG Galaxy and Extract-SNI][extract-sni-2]
 
 ### [go-helpers](go-helpers)
 Go utility code.
@@ -246,9 +247,9 @@ Learning Golang by creating a TLS terminating proxy.
 ### [Hipchat Proxy](hipchat-proxy)
 Small proxy that I wrote for proxying Hipchat.
 
-- Main blog post
+* Main blog post
     - [Proxying Hipchat Part 3: SSL Added and Removed Here][hipchat-3]
-- Related blogs:
+* Related blogs:
     - [Proxying Hipchat Part 1: Where did the Traffic Go?][hipchat-1]
     - [Proxying Hipchat Part 2: So You Think You Can Use Burp?][hipchat-2]
 
@@ -261,9 +262,9 @@ PAWS 2.1 is a fork by `Matthias C. Hormann` at
 [https://github.com/Moonbase59/PAWS][paws-github]. PAWS was originally created
 by `Roger Plowman`.
 
-- Blog post
+* Blog post
     - [Malware Adventure][malware-adventure-blog]
-- Github repository (because there are links to it)
+* Github repository (because there are links to it)
     - [https://github.com/parsiya/malwareadventure][malware-adventure-github]
 
 ### [Customizing SimpleHTTPServer](python-simplehttpserver)
@@ -275,6 +276,9 @@ A few python scripts to extract information from pcap files to csv.
 
 ### [sarif-info](sarif-info)
 Personal utility to work with SARIF files.
+
+### [Meowdoku Solver](meowdoku)
+Solves Meowdoku cat-placement puzzles using Z3.
 
 ## [.NET Remoting](net-remoting)
 Code and example program for:
@@ -289,8 +293,8 @@ Code for the blog post [YAML Wrangling with Rust][yaml-rust].
 ### [Knee Deep in tree-sitter](knee-deep-tree-sitter)
 Code for the "Knee Deep in tree-sitter" blog posts.
 
-- [Knee Deep in tree-sitter Queries][knee-deep-tree-sitter-1]
-- [Knee Deep in tree-sitter CST][knee-deep-tree-sitter-2]
+* [Knee Deep in tree-sitter Queries][knee-deep-tree-sitter-1]
+* [Knee Deep in tree-sitter CST][knee-deep-tree-sitter-2]
 
 ### [fearless-concurrency](fearless-concurrency)
 Notes and exercises from learning Rust from "The Book."
@@ -321,12 +325,12 @@ Mostly Burp extension code.
 ### [Cryptography in Python Burp Extensions](python-burp-crypto)
 Code and example program used in:
 
-- [Cryptography in Python Burp Extensions][python-burp-crypto-blog]
+* [Cryptography in Python Burp Extensions][python-burp-crypto-blog]
 
 ### [Hiding OPTIONS in Burp](burp-filter-options)
 Code used in:
 
-- [Hiding OPTIONS - An Adventure in Dealing with Burp Proxy in an Extension][burp-filter-options-blog]
+* [Hiding OPTIONS - An Adventure in Dealing with Burp Proxy in an Extension][burp-filter-options-blog]
 
 ### Swing in Python Burp Extensions
 
@@ -348,7 +352,7 @@ Sample code to learn how to interact with a SQLite database in Java with
 ### [Sample Java Burp Extension](burp-sample-extension-java)
 Sample Burp extension in Java for:
 
-- [Developing and Debugging Java Burp Extensions with Visual Studio Code][burp-debug].
+* [Developing and Debugging Java Burp Extensions with Visual Studio Code][burp-debug].
 
 [burp-debug]: https://parsiya.net/blog/2019-12-02-developing-and-debugging-java-burp-extensions-with-visual-studio-code/
 
@@ -390,7 +394,7 @@ with a specific seed to create a key stream. See the blog post at:
 ## [Endpoint Discovery using Windows DNS Cache](dns-cache)
 A couple of PowerShell scripts that use the Windows DNS cache to discover application endpoints.
 
-- Blog post: [Thick Client Proxying - Part 9 - The Windows DNS Cache][dns-cache]
+* Blog post: [Thick Client Proxying - Part 9 - The Windows DNS Cache][dns-cache]
 
 ## Node
 node.js because it's hip.
